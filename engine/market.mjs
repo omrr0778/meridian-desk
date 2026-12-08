@@ -118,6 +118,7 @@ const CNBC = { NDX: ".NDX", SPX: ".SPX", NQ: "@NQ.1", DXY: ".DXY", US10Y: "US10Y
 async function cnbc() {
   const d = await http(`https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=${encodeURIComponent(Object.values(CNBC).join("|"))}&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json`, { ms: 7000 });
   const list = d?.FormattedQuoteResult?.FormattedQuote || [];
+  if (!list.length) console.log("cnbc empty", JSON.stringify(d).slice(0, 200));
   const n = x => x == null ? null : parseFloat(String(x).replace(/[,%+]/g, ""));
   const out = {};
   for (const q of list) {
@@ -137,7 +138,7 @@ async function macro() {
   const hist = await kget("history", []);
   const h60 = hist.filter(h => h.ndx && Math.abs(h.ts - (Date.now() - 3600e3)) < 15 * 60e3).at(-1);
   if (v.NDX && h60 && v.NDX.state === "REGULAR") v.NDX.ch1h = (v.NDX.price / h60.ndx - 1) * 100;
-  if (!Object.keys(v).length && cached) return cached.v;
+  if (!Object.keys(v).length) return cached?.v || {};
   await kset("cache:macro", { ts: Date.now(), v });
   return v;
 }

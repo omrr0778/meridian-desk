@@ -33,20 +33,26 @@ export async function ask(user, { tier = "fast", max = 900, system = PERSONA, ti
   const b = await budgetOk();
   if (!b.ok) return null;
   const list = (tier === "deep" && b.s.aiMode !== "eco") ? MODELS.deep : MODELS.fast;
-  for (const model of list) {
+  const endpoints = [
+    { url: "https://models.github.ai/inference/chat/completions", id: m => m },
+    { url: "https://models.inference.ai.azure.com/chat/completions", id: m => m.split("/").pop() },
+  ];
+  for (const model of list) for (const ep of endpoints) {
     try {
       const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), timeout);
-      const r = await fetch("https://models.github.ai/inference/chat/completions", {
-        method: "POST", signal: ctl.signal,
-        headers: { "content-type": "application/json", accept: "application/vnd.github+json", "x-github-api-version": "2022-11-28", authorization: `Bearer ${process.env.GITHUB_TOKEN}` },
-        body: JSON.stringify({ model, max_tokens: max, temperature: 0.4, messages: [{ role: "system", content: system }, { role: "user", content: user }] }),
+      const r = await fetch(ep.url, {
+        method: "POST", signal: ctl.signal, redirect: "error",
+        headers: { "content-type": "application/json", accept: "application/json", authorization: `Bearer ${process.env.GITHUB_TOKEN}` },
+        body: JSON.stringify({ model: ep.id(model), max_tokens: max, temperature: 0.4, messages: [{ role: "system", content: system }, { role: "user", content: user }] }),
       }).finally(() => clearTimeout(t));
-      if (!r.ok) { console.log("AI", model, r.status, (await r.text()).slice(0, 160)); if (r.status === 429 || r.status === 404 || r.status === 400 || r.status === 403) continue; return null; }
       const raw = await r.text(); let j;
-      try { j = JSON.parse(raw); } catch { console.log("AI", model, r.status, "non-JSON:", raw.slice(0, 300).replace(/\s+/g, " ")); continue; }
+      try { j = JSON.parse(raw); } catch { console.log("AI", ep.url.split("/")[2], model, r.status, r.headers.get("content-type"), "non-JSON:", raw.slice(0, 200).replace(/\s+/g, " ")); continue; }
+      if (!r.ok) { console.log("AI", ep.url.split("/")[2], model, r.status, raw.slice(0, 200)); continue; }
+      const out = (j.choices?.[0]?.message?.content || "").trim();
+      if (!out) continue;
       await kset(b.key, b.used + 1);
-      return (j.choices?.[0]?.message?.content || "").trim() || null;
-    } catch (e) { console.log("AI", model, e.message); }
+      return out;
+    } catch (e) { console.log("AI", ep.url.split("/")[2], model, e.message); }
   }
   return null;
 }
