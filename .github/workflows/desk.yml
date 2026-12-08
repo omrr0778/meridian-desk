@@ -1,0 +1,50 @@
+name: Meridian Desk
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      brief:
+        description: "Briefing sofort erzeugen (now, morning, preopen, close, week) – leer lassen für normalen Takt"
+        required: false
+        default: ""
+permissions:
+  contents: write
+  models: read
+concurrency:
+  group: desk
+  cancel-in-progress: false
+jobs:
+  cycle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Desk-Gedächtnis laden
+        run: git clone -q --depth 1 --branch data "https://github.com/${{ github.repository }}.git" data || mkdir -p data
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund --silent
+      - name: Takt ausführen
+        run: node engine/run.mjs
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC || vars.NTFY_TOPIC }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          FORCE_BRIEF: ${{ inputs.brief }}
+      - name: Wochen-Heartbeat (hält den Zeitplan aktiv)
+        run: |
+          if [ -f data/.keepalive ]; then
+            cp data/.keepalive docs/heartbeat.txt && rm data/.keepalive
+            git config user.name "meridian-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add docs/heartbeat.txt && git commit -qm "Wochenausblick $(cat docs/heartbeat.txt)" && git push -q || true
+          fi
+      - name: Desk-Gedächtnis speichern
+        run: |
+          cd data && rm -rf .git
+          git init -q -b data
+          git config user.name "meridian-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "desk $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" data

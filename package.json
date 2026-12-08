@@ -1,0 +1,7 @@
+{
+  "name": "meridian-desk",
+  "private": true,
+  "type": "module",
+  "scripts": { "cycle": "node engine/run.mjs" },
+  "dependencies": { "fast-xml-parser": "^5.12.1" }
+}
