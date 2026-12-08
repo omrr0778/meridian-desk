@@ -114,11 +114,29 @@ async function stooq() {
   }
   return out;
 }
+const CNBC = { NDX: ".NDX", SPX: ".SPX", NQ: "@NQ.1", DXY: ".DXY", US10Y: "US10Y", VIX: ".VIX", GOLD: "@GC.1", OIL: "@CL.1", MSTR: "MSTR", COIN: "COIN", IBIT: "IBIT" };
+async function cnbc() {
+  const d = await http(`https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=${encodeURIComponent(Object.values(CNBC).join("|"))}&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json`, { ms: 7000 });
+  const list = d?.FormattedQuoteResult?.FormattedQuote || [];
+  const n = x => x == null ? null : parseFloat(String(x).replace(/[,%+]/g, ""));
+  const out = {};
+  for (const q of list) {
+    const k = Object.keys(CNBC).find(k => CNBC[k] === q.symbol); if (!k) continue;
+    const price = n(q.last), ch = n(q.change_pct);
+    if (!isFinite(price)) continue;
+    out[k] = { price, chDay: isFinite(ch) ? ch : null, ch1h: null, state: q.curmktstatus === "REG_MKT" ? "REGULAR" : q.curmktstatus === "PRE_MKT" ? "PRE" : "CLOSED" };
+  }
+  return out;
+}
 async function macro() {
   const cached = await kget("cache:macro");
   if (cached && Date.now() - cached.ts < 4 * 60e3) return cached.v;
-  let v = await safe(yahooSpark(), {});
-  if (Object.keys(v).length < 6) v = { ...(await safe(stooq(), {})), ...v };
+  let v = await safe(cnbc(), {});
+  if (Object.keys(v).length < 6) v = { ...(await safe(yahooSpark(), {})), ...v };
+  // intraday 1h change from our own history of NDX (each run ~10 min apart)
+  const hist = await kget("history", []);
+  const h60 = hist.filter(h => h.ndx && Math.abs(h.ts - (Date.now() - 3600e3)) < 15 * 60e3).at(-1);
+  if (v.NDX && h60 && v.NDX.state === "REGULAR") v.NDX.ch1h = (v.NDX.price / h60.ndx - 1) * 100;
   if (!Object.keys(v).length && cached) return cached.v;
   await kset("cache:macro", { ts: Date.now(), v });
   return v;

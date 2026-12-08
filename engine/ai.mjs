@@ -38,11 +38,12 @@ export async function ask(user, { tier = "fast", max = 900, system = PERSONA, ti
       const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), timeout);
       const r = await fetch("https://models.github.ai/inference/chat/completions", {
         method: "POST", signal: ctl.signal,
-        headers: { "content-type": "application/json", authorization: `Bearer ${process.env.GITHUB_TOKEN}` },
+        headers: { "content-type": "application/json", accept: "application/vnd.github+json", "x-github-api-version": "2022-11-28", authorization: `Bearer ${process.env.GITHUB_TOKEN}` },
         body: JSON.stringify({ model, max_tokens: max, temperature: 0.4, messages: [{ role: "system", content: system }, { role: "user", content: user }] }),
       }).finally(() => clearTimeout(t));
       if (!r.ok) { console.log("AI", model, r.status, (await r.text()).slice(0, 160)); if (r.status === 429 || r.status === 404 || r.status === 400 || r.status === 403) continue; return null; }
-      const j = await r.json();
+      const raw = await r.text(); let j;
+      try { j = JSON.parse(raw); } catch { console.log("AI", model, r.status, "non-JSON:", raw.slice(0, 300).replace(/\s+/g, " ")); continue; }
       await kset(b.key, b.used + 1);
       return (j.choices?.[0]?.message?.content || "").trim() || null;
     } catch (e) { console.log("AI", model, e.message); }
