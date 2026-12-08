@@ -89,8 +89,10 @@ const STOOQ = { NDX: "^ndx", SPX: "^spx", NQ: "nq.f", DXY: "dx.f", US10Y: "10usy
 // one batched request instead of 11 (Yahoo rate-limits cloud IPs); Stooq as fallback
 async function yahooSpark() {
   const syms = Object.values(MACRO);
-  const d = await http(`https://query2.finance.yahoo.com/v8/finance/spark?symbols=${encodeURIComponent(syms.join(","))}&range=1d&interval=5m`, { ms: 7000 });
+  const d = await http(`https://query1.finance.yahoo.com/v8/finance/spark?symbols=${encodeURIComponent(syms.join(","))}&range=1d&interval=5m`, { ms: 7000 });
   const out = {};
+  if (!d || typeof d !== "object") return out;
+  console.log("yahoo spark keys", Object.keys(d).slice(0, 4).join(","));
   for (const [k, sym] of Object.entries(MACRO)) {
     let closes, prev, t;
     const r = d[sym] || d.spark?.result?.find(x => x.symbol === sym)?.response?.[0];
@@ -116,7 +118,7 @@ async function stooq() {
 }
 const CNBC = { NDX: ".NDX", SPX: ".SPX", NQ: "@NQ.1", DXY: ".DXY", US10Y: "US10Y", VIX: ".VIX", GOLD: "@GC.1", OIL: "@CL.1", MSTR: "MSTR", COIN: "COIN", IBIT: "IBIT" };
 async function cnbc() {
-  const d = await http(`https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=${encodeURIComponent(Object.values(CNBC).join("|"))}&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json`, { ms: 7000 });
+  const d = await http(`https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=${encodeURIComponent(Object.values(CNBC).join("|"))}&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json`, { ms: 12000 });
   const list = d?.FormattedQuoteResult?.FormattedQuote || [];
   if (!list.length) console.log("cnbc empty", JSON.stringify(d).slice(0, 200));
   const n = x => x == null ? null : parseFloat(String(x).replace(/[,%+]/g, ""));
@@ -129,11 +131,22 @@ async function cnbc() {
   }
   return out;
 }
+async function stooqEach() {
+  const out = {};
+  for (const [k, sym] of Object.entries(STOOQ).slice(0, 8)) {
+    const csv = await safe(http(`https://stooq.com/q/l/?s=${encodeURIComponent(sym)}&f=sd2t2ohlcp&h&e=csv`, { ms: 5000, text: true }));
+    const row = csv?.trim().split("\n")[1]?.split(",");
+    if (row && isFinite(+row[6]) && +row[6] > 0) out[k] = { price: +row[6], chDay: +row[7] ? (+row[6] / +row[7] - 1) * 100 : null, ch1h: null, state: null };
+  }
+  return out;
+}
 async function macro() {
   const cached = await kget("cache:macro");
   if (cached && Date.now() - cached.ts < 4 * 60e3) return cached.v;
   let v = await safe(cnbc(), {});
-  if (Object.keys(v).length < 6) v = { ...(await safe(yahooSpark(), {})), ...v };
+  console.log("macro cnbc", Object.keys(v).length);
+  if (Object.keys(v).length < 6) { const y = await safe(yahooSpark(), {}); console.log("macro yahoo", Object.keys(y).length); v = { ...y, ...v }; }
+  if (Object.keys(v).length < 4) { const q = await safe(stooqEach(), {}); console.log("macro stooq", Object.keys(q).length); v = { ...q, ...v }; }
   // intraday 1h change from our own history of NDX (each run ~10 min apart)
   const hist = await kget("history", []);
   const h60 = hist.filter(h => h.ndx && Math.abs(h.ts - (Date.now() - 3600e3)) < 15 * 60e3).at(-1);
