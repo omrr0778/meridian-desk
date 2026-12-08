@@ -15,12 +15,29 @@ const st = await step("refresh", refresh);
 let alerts = 0;
 if (st) alerts = await step("alerts", () => runAlerts(st)) || 0;
 
-// fixed briefings (Berlin time), each at most once per day
+// Claude-Briefing (von geplanten Claude-Aufgaben nach ai/brief.json geschrieben) übernehmen und pushen
+const aiFile = path.resolve("ai/brief.json");
+await step("claude-brief", async () => {
+  if (!fs.existsSync(aiFile)) return;
+  const cb = JSON.parse(fs.readFileSync(aiFile, "utf8"));
+  const seen = await kget("claudeBriefTs", 0);
+  if (!cb?.ts || cb.ts <= seen || Date.now() - cb.ts > 6 * 3600e3) return;
+  const snap = await kget("snap");
+  const brief = { ...cb, ai: true, by: "claude", score: snap?.regime?.score ?? cb.score, regime: snap?.regime?.label ?? cb.regime };
+  await kset("brief", brief);
+  const log = await kget("briefs", []); log.unshift({ ts: brief.ts, kind: brief.kind, title: brief.title, by: "claude" }); await kset("briefs", log.slice(0, 30));
+  await tgSend(briefHTML(brief), { tags: "brain", buttons: [[{ text: "Warum bewegt sich BTC?", callback_data: "why:BTC" }]] });
+  await kset("claudeBriefTs", cb.ts);
+  console.log("Claude-Briefing gepusht:", brief.kind, brief.title);
+});
+
+// fixed briefings (Berlin time), each at most once per day — Regelwerk als Fallback, falls kein Claude-Briefing kam
 const b = berlin();
 const wk = !["Sat", "Sun"].includes(b.wd);
 const kind = b.h === 7 ? "morning" : (b.h === 15 && wk) ? "preopen" : (b.h === 22 && wk) ? "close" : (b.h === 18 && b.wd === "Sun") ? "week" : null;
 const sent = await kget("briefSent", {});
-if (process.env.FORCE_BRIEF || (kind && sent[kind] !== b.date)) {
+const recentClaude = Date.now() - (await kget("claudeBriefTs", 0)) < 3 * 3600e3;
+if (process.env.FORCE_BRIEF || (kind && sent[kind] !== b.date && !recentClaude)) {
   const k = process.env.FORCE_BRIEF || kind;
   await step("brief", async () => {
     const brief = await makeBrief(k);

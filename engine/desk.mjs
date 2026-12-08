@@ -79,7 +79,7 @@ function templateBrief(kind, s, news, cal) {
 }
 export function briefHTML(b) {
   const icon = { bullish: "🟢", neutral: "⚪️", bearish: "🔴" };
-  const kindL = { morning: "Morgen-Briefing", preopen: "Pre-Market USA", close: "US-Close", week: "Wochenausblick", now: "Lagebild" }[b.kind] || "Briefing";
+  const kindL = ({ morning: "Morgen-Briefing", preopen: "Pre-Market USA", close: "US-Close", week: "Wochenausblick", now: "Lagebild" }[b.kind] || "Briefing") + (b.by === "claude" ? " · Claude" : "");
   let h = `<b>${esc(kindL)} · Desk-Score ${b.score ?? "–"} (${esc(b.regime || "")})</b>\n<b>${esc(b.title)}</b>\n\n${esc(b.summary || "")}`;
   if (b.drivers?.length) h += `\n\n<b>Treiber</b>\n` + b.drivers.map(d => `• <b>${esc(d.t)}</b>: ${esc(d.why)}`).join("\n");
   if (b.coins?.length) h += `\n\n<b>Majors</b>\n` + b.coins.map(c => `${icon[c.bias] || "•"} <b>${esc(c.sym)}</b>: ${esc(c.view)}\n   <i>${esc(c.zones || "")}</i>\n   ${esc(c.plan || "")}`).join("\n");

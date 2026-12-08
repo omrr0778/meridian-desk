@@ -251,10 +251,10 @@ code{font-family:"Geist Mono",monospace;font-size:13px;background:rgba(255,255,2
     <div class="card">
       <div class="h2">Zeitplan</div>
       <div class="sched">
-        <b class="n">07:05</b><span>Morgen-Briefing: Nacht, Asien, Lage, Plan</span>
-        <b class="n">15:05</b><span>Pre-Market USA (Mo–Fr), 25 Min. vor der Eröffnung</span>
-        <b class="n">22:05</b><span>US-Close (Mo–Fr): Was hat die Session entschieden?</span>
-        <b class="n">So 18:05</b><span>Wochenausblick mit Kalender und Szenarien</span>
+        <b class="n">06:47</b><span>Morgen-Briefing von Claude (am Wochenende 08:47)</span>
+        <b class="n">14:47</b><span>Pre-Market USA (Mo–Fr), vor der Eröffnung um 15:30</span>
+        <b class="n">21:47</b><span>US-Close (Mo–Fr): Was hat die Session entschieden?</span>
+        <b class="n">So 17:47</b><span>Wochenausblick mit Kalender und Szenarien</span>
         <b class="n">alle 10′</b><span>Scan: Kurs-Impulse, Levels, Funding/OI, Nasdaq, VIX, Dollar, Renditen, Fear & Greed, Termine in 30 Min., Breaking News (KI-geprüft), eigene Preisalarme</span>
       </div>
     </div>
@@ -400,7 +400,7 @@ function dial() {
   $("#regTs").textContent = "Stand " + tm(S.snap.ts);
   const b = S.brief;
   $("#reading").textContent = b?.title || `${R.label}: Desk-Score ${R.score} von 100`;
-  $("#readingSub").textContent = b ? `${({ morning: "Morgen-Briefing", preopen: "Pre-Market", close: "US-Close", week: "Wochenausblick", now: "Lagebild" })[b.kind] || ""} · ${ago(b.ts)}${b.ai ? "" : " · Regelwerk"}` : "Das Regime-Modell gewichtet Trend, Momentum, Liquidität, Dollar, Nasdaq, VIX, Positionierung und Sentiment.";
+  $("#readingSub").textContent = b ? `${({ morning: "Morgen-Briefing", preopen: "Pre-Market", close: "US-Close", week: "Wochenausblick", now: "Lagebild" })[b.kind] || ""} · ${ago(b.ts)}${b.by === "claude" ? " · Claude" : b.ai ? "" : " · Regelwerk"}` : "Das Regime-Modell gewichtet Trend, Momentum, Liquidität, Dollar, Nasdaq, VIX, Positionierung und Sentiment.";
 }
 
 // ---------- briefing ----------
@@ -408,7 +408,7 @@ function brief() {
   const b = S.brief, el = $("#brief");
   const kinds = [["now", "Jetzt"], ["morning", "Morgen"], ["preopen", "Pre-Market"], ["close", "US-Close"], ["week", "Woche"]];
   const bl = botLink();
-  const ctl = `<div class="row" style="margin-top:14px">${bl ? `<a class="btn pri" style="text-decoration:none;display:inline-flex;align-items:center" href="${E(bl)}" target="_blank" rel="noopener">Neues Lagebild im Bot (/brief)</a>` : ""}<span class="faint" style="font-size:12.5px">Automatisch um 07:05, 15:05 und 22:05 Uhr</span></div>`;
+  const ctl = `<div class="row" style="margin-top:14px">${bl ? `<a class="btn pri" style="text-decoration:none;display:inline-flex;align-items:center" href="${E(bl)}" target="_blank" rel="noopener">Neues Lagebild im Bot (/brief)</a>` : ""}<span class="faint" style="font-size:12.5px">Claude-Briefings automatisch per Push</span></div>`;
 
   if (!b) { el.innerHTML = `<div class="tagk">Briefing</div><h3>Noch kein Briefing</h3><p class="dim">Das erste kommt automatisch um 07:05, 15:05 oder 22:05 Uhr, oder du erstellst eins jetzt.</p>${ctl}`; bindBrief(); return; }
   const L = { morning: "Morgen-Briefing", preopen: "Pre-Market USA", close: "US-Close", week: "Wochenausblick", now: "Lagebild" };
@@ -565,8 +565,10 @@ function bot() {
   $("#alertSet").innerHTML = rows.map(([k, l]) => `<div class="tg"><span>${l}<br><small class="faint">/${A[k] ? "aus" : "an"} ${k}</small></span><b class="${A[k] ? "up" : "faint"}">${A[k] ? "an" : "aus"}</b></div>`).join("") + `<div class="tg"><span>Nachtruhe 23–07 Uhr<br><small class="faint">/ruhe</small></span><b class="${st.quiet ? "up" : "faint"}">${st.quiet ? "an" : "aus"}</b></div><div class="tg"><span>Impuls-Schwellen (60 Min.)<br><small class="faint">/schwelle BTC 2,5</small></span><span class="n">${SYMS.map(k => `${k} ${nf(st.moveThreshold[k], 1)}%`).join(" · ")}</span></div><div class="faint" style="font-size:12.5px;margin-top:10px">Einstellungen änderst du per Befehl im Bot; die App zeigt sie nach dem nächsten Takt.</div>`;
   const ai = S.ai || {};
   $("#aiMode").innerHTML = ["off", "eco", "pro"].map(x => `<span class="chip ${x === st.aiMode ? "on" : ""}">${x}</span>`).join("");
-  $("#aiUse").textContent = ai.available ? `${ai.used} / ${ai.cap} Analysen heute` : "inaktiv";
-  $("#aiNote").innerHTML = "Läuft kostenlos über GitHub Models. <b>pro</b>: großes Modell für Briefings, kleines für Alerts. <b>eco</b>: nur das kleine. <b>off</b>: nur Regelwerk. Umschalten: <code>/ki pro</code>, <code>/ki eco</code>, <code>/ki aus</code>.";
+  $("#aiMode").innerHTML = "";
+  const cb = (S.briefs || []).find(x => x.by === "claude");
+  $("#aiUse").textContent = cb ? "letztes Claude-Briefing " + ago(cb.ts) : "wartet auf erstes Briefing";
+  $("#aiNote").innerHTML = "Die Briefings schreibt <b>Claude</b>: Recherche im Web und auf X, Analyse der Live-Daten des Desks, Szenarien für BTC, ETH und SOL, Radar. Sie kommen um 06:47, 14:47 und 21:47 Uhr (Mo–Fr), am Wochenende um 08:47 Uhr und sonntags um 17:47 Uhr den Wochenausblick, jeweils als Push. Die Alerts dazwischen entstehen rund um die Uhr aus dem Regelwerk.";
   const pa = st.priceAlerts || [];
   $("#paList").innerHTML = (pa.map((p, i) => `<div class="kv"><span>${i + 1}. ${E(p.sym)} ${p.dir === "above" ? "über" : "unter"} <b class="n">${usd(p.price)}</b></span><span class="faint">/alarm weg ${i + 1}</span></div>`).join("") || `<div class="faint" style="font-size:13px">Keine aktiven Preisalarme.</div>`) + `<div class="faint" style="font-size:12.5px;margin-top:8px">Neu: <code>/alarm BTC 100000</code> im Bot</div>`;
   $("#keyBox").innerHTML = `Letzter Takt ${S.ts ? ago(S.ts) : "–"}${S.run ? ` · ${nf(S.run.took / 1000, 1)} s` : ""}. Motor: <a href="${E(repoUrl)}/actions" target="_blank" rel="noopener">GitHub Actions</a>, App: GitHub Pages.`;

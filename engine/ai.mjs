@@ -2,7 +2,8 @@
 import { kget, kset, getSettings, berlin } from "./util.mjs";
 
 // Free AI via GitHub Models, authenticated with the workflow's own GITHUB_TOKEN (permissions: models: read).
-export const aiAvailable = () => !!process.env.GITHUB_TOKEN;
+// GitHub Models wurde am 30.07.2026 eingestellt. Die KI-Analyse kommt jetzt von Claude (geplante Aufgaben schreiben ai/brief.json).
+export const aiAvailable = () => !!process.env.AI_ENDPOINT_ENABLED;
 const MODELS = {
   fast: ["openai/gpt-4.1-mini", "openai/gpt-4o-mini", "meta/Llama-3.3-70B-Instruct"],
   deep: ["openai/gpt-4.1", "openai/gpt-4o", "openai/gpt-4.1-mini"],
