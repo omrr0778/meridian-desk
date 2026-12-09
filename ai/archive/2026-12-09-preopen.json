@@ -1,0 +1,81 @@
+{
+  "ts": 1796824231342,
+  "kind": "preopen",
+  "title": "BTC zurück bei $49.600: ETF-Zuflüsse vor der Fed, $55k bleibt die Trendgrenze",
+  "summary": "BTC steht bei $49.632 (24h +4,2 %, 1h +2,2 %) und notiert damit 22 % über dem Tief vom 5.12. bei $40.811. Getragen wird der Anstieg von ETF-Zuflüssen und Short-Eindeckungen, eine konkrete Nachricht fehlt. Vor der Fed um 20:00 Uhr ist eine Erhöhung auf 4,00–4,25 % eingepreist, entscheidend sind die Dots für 2027. Desk-Score 29 (Risk-Off), Fear & Greed 5: Die Erholung läuft gegen eine weiter extrem ängstliche Stimmung, der Trend unter den SMA20-Linien bleibt abwärts.",
+  "drivers": [
+    {
+      "t": "ETF-Flows drehen erstmals positiv",
+      "why": "Laut Crypto Briefing flossen den US-Spot-BTC-ETFs am 8.12. netto $418 Mio. zu, laut TFTC am 7.12. bereits +$214 Mio., getragen von FBTC (+$340 Mio.), während IBIT weiter verlor. Das sind die ersten zusammenhängenden Zuflusstage nach sechs Abflusswochen (rund −$7,8 Mrd.). Zwei Tage machen noch keine Trendwende; hält die Serie über die Fed, fehlt dem Markt nicht mehr der Strukturkäufer."
+    },
+    {
+      "t": "FOMC 20:00 Uhr: Erhöhung eingepreist, Dots entscheiden",
+      "why": "Laut InvestingLive erwartet der Markt 25 bp auf 4,00–4,25 % bei einem 11:1-Votum (Waller für 50 bp) und preist für 2027 zwei weitere Erhöhungen ein, mit Chance auf eine dritte. Laut CME FedWatch liegt die Wahrscheinlichkeit für den Schritt heute bei rund 95 %. Zeigt der Median nur eine Erhöhung für 2027, wirkt das dovish und kann die Erholung verlängern; drei oder mehr wären ein klares Risk-Off-Signal. Bezeichnet Warsh die Finanzbedingungen als noch locker, gilt das als hawkish."
+    },
+    {
+      "t": "Quantum-Schock wird verdaut",
+      "why": "Laut 21Shares löste der NSA-Aufruf vom 2.12., den Umstieg auf Post-Quanten-Kryptografie zu beschleunigen, zusammen mit Falschmeldungen den Absturz um rund 26 % zwischen dem 2. und 5.12. aus. Glassnode meldet für den 3.12. realisierte Verluste von rund $4 Mrd., ein Rekord. Ein praktischer Angriff ist nicht bekannt. Die Bitcoin-Entwickler wollen bis Ende Januar BIP-Entwürfe vorlegen, Solana peilt den 31.3.2027 an. Damit wird aus der Panik ein Thema mit Fahrplan, das die Bewertungen dennoch länger belasten kann."
+    },
+    {
+      "t": "Politischer Druck und US-Aktien",
+      "why": "Trump fordert laut Bloomberg und CNBC per E-Mail an die Gouverneure eine kräftige Senkung, während die Fed erhöht. Laut MarketWatch stehen Dow und S&P 500 vor einem Death Cross, laut Schlagzeilen fallen die US-Futures vor dem Open deutlich. Krypto hat sich zuletzt von Aktien abgekoppelt, ein schwacher Handelsstart kann den Squeeze aber abwürgen."
+    }
+  ],
+  "coins": [
+    {
+      "sym": "BTC",
+      "bias": "neutral",
+      "view": "$49.632, 24h +4,2 %, 7T −15,7 %, RSI 32,7 im Tages- und 53 im 4h-Chart (das 4h-Bild ist neutralisiert). Das Volumen liegt beim 0,77-Fachen des Schnitts, nach 0,23 heute Morgen, die Bewegung bekommt also Beteiligung. Funding laut Desk-Feed +11 % p.a. ohne Perp-Prämie, OI $2,23 Mrd.: kein Hebelexzess. Der Kurs liegt weiter 11 % unter SMA20 ($55.547) und 29 % unter SMA200 ($70.252).",
+      "zones": "Support $47.284 (Tageseröffnung) / $46.160 (24h-Tief) / $40.811 (90-Tage-Tief) · Widerstand $49.713 (24h-Hoch) / $55.111 / $55.547 (SMA20) / $57.493",
+      "plan": "Spot-Szenario: Hält BTC nach der Fed auf Tagesbasis über $48.700 bis $49.700, wird ein Lauf in die Zone $55.100–55.500 (SMA20, Widerstand) wahrscheinlicher. Dort entscheidet sich, ob es nur eine Bärenmarkt-Rally ist. Wer Tranchen plant, hat $46–47k und $41k als Zonen; Verfolgen auf Kerzenhöhe nach 20:00 Uhr ist mit ATR $3.865 teuer. Invalidierung des Erholungsszenarios: Tagesschluss unter $46.160, für den mittelfristigen Boden unter $40.800 (dann $38.800 laut 21Shares)."
+    },
+    {
+      "sym": "ETH",
+      "bias": "neutral",
+      "view": "$1.472, 24h +1,6 %, 1h +2,1 %, RSI 33,2 (4h 49), −70 % vom ATH. Das Funding ist laut Desk-Feed von −15,9 % heute Morgen auf +11 % p.a. gedreht: Der Short-Überhang ist weitgehend eingedeckt, weiterer Squeeze-Treibstoff fehlt. Laut SoSoValue gab es am 8.12. den 17. Abflusstag der ETH-ETFs in Folge (−$10,4 Mio., ETHA +$52 Mio., FETH −$40 Mio.); die Abflüsse werden kleiner.",
+      "zones": "Support $1.428 (Tageseröffnung) / $1.401 (24h-Tief) / $1.242 (90-Tage-Tief) · Widerstand $1.527 / $1.592–1.604 (SMA20) / $1.717",
+      "plan": "Spot-Szenario: Ein Tagesschluss über $1.527 öffnet den Weg zur Zone $1.592–1.604, erst darüber verbessert sich der Trend. Bleibt ETH relativ schwächer als BTC (ETH/BTC fällt weiter), ist BTC die sauberere Wahl für eine Erholung. Fällt $1.401, ist $1.242 wieder Ziel. Invalidierung bullischer Szenarien: Wochenschluss unter $1.242."
+    },
+    {
+      "sym": "SOL",
+      "bias": "neutral",
+      "view": "$61,75, 24h +3,2 %, 7T −12,4 %, RSI 35,4 (4h 49), +19 % vom 90-Tage-Tief bei $52,10. Das Volumen ist mit dem 0,57-Fachen des Schnitts dünn. Laut Crypto.news gab es bei den SOL-ETFs vom 2. bis 4.12. keine Netto-Flows und in der Woche −$5,4 Mio. Die Solana Foundation hat den Post-Quanten-Schutz auf Mainnet für den 31.3.2027 angekündigt, das nimmt Druck aus der Quantum-Debatte.",
+      "zones": "Support $59,66 (Tageseröffnung) / $58,54 (24h-Tief) / $52,10 · Widerstand $62,09 (24h-Hoch) / $64,82–65,73 (Short-Liquidationscluster bei rund $65 laut CoinGlass) / $67,28 (SMA20)",
+      "plan": "Spot-Szenario: Ein Ausbruch über $65,73 kann die Short-Liquidationen um $65 auslösen und Richtung $67–68 (SMA20) laufen, das wäre das erste echte Stärkezeichen. Bleibt SOL unter $62, ist die Zone $52–58 weiter der Bereich für Staffelkäufe, sofern BTC $46k hält. Invalidierung: Tagesschluss unter $52,10."
+    }
+  ],
+  "macro": "NDX zuletzt +0,9 % auf 26.691, S&P 500 +0,5 % auf 7.257. Vor dem Open fallen die US-Futures laut Schlagzeilen deutlich, Dow und S&P stehen laut MarketWatch vor einem Death Cross, laut Bloomberg belastet die Nvidia-Prüfung den KI-Trade. US10Y 4,975 % (−0,7 %), DXY 104,63 (−0,1 %), VIX 22,3 (+2,2 %), Gold $3.801, Öl $82,5. Fed heute 20:00 Uhr: 25 bp auf 4,00–4,25 % gelten als sicher. Für 2027 preist der Markt zwei bis drei weitere Erhöhungen ein, ein Median mit nur einer Erhöhung wäre dovish. Trump erhöht öffentlich den Druck auf Warsh. Morgen 14:30 Uhr folgt der CPI (Gesamt y/y 3,7 %, Kern m/m 0,2 %).",
+  "liquidity": "Spot-BTC-ETFs: +$214 Mio. am 7.12. und +$418 Mio. am 8.12., vorher sechs Abflusswochen (−$7,8 Mrd.) und ein Rekordabfluss im November (−$6,2 Mrd.). Laut Desk-News hat FBTC allein $298 Mio. eingesammelt. ETH-ETFs: 17 Abflusstage in Folge, die Beträge werden aber kleiner. SOL-ETFs: praktisch keine Nachfrage. Stablecoin-Angebot $280,1 Mrd., 7T −0,2 %, 30T −3,4 %: Neues Kapital kommt noch nicht ins System. Open Interest gesamt BTC $2,23 Mrd., ETH $1,10 Mrd., SOL $0,26 Mrd. bei einheitlich +11 % p.a. Funding laut Desk-Feed: neutral, nicht überhitzt.",
+  "calendar": [
+    { "when": "Mi 15:30", "event": "US-Börseneröffnung", "why": "Die Futures liegen vor dem Open im Minus. Ein schwacher Start bei Tech und KI (Nvidia-Prüfung) testet, ob Krypto weiter entkoppelt bleibt." },
+    { "when": "Mi 20:00", "event": "Fed-Zinsentscheid (Konsens 4,25 % Obergrenze), Statement und Projektionen", "why": "Die Dots für 2027 sind der Hebel: Eine Erhöhung wirkt dovish, zwei sind eingepreist, drei oder mehr bedeuten Risk-Off. Wichtig sind auch Zahl und Richtung der Dissents (Waller, Cook, Hammack für 50 bp?)." },
+    { "when": "Mi 20:30", "event": "Pressekonferenz Kevin Warsh", "why": "Seine Einschätzung der Finanzbedingungen (noch locker = hawkish, deutlich gestrafft = dovish) und mögliche Hinweise auf Januar bewegen Renditen und BTC sofort." },
+    { "when": "Do 14:30", "event": "US-CPI November (Kern m/m Prognose 0,2 %, y/y 2,9 %; Gesamt y/y 3,7 %)", "why": "Bestätigt oder kippt die Fed-Lesart. Ein Kern um 0,3 % m/m stärkt das Lager, das im Januar erneut erhöhen will." },
+    { "when": "Fr 20:00", "event": "Fed-Gouverneur Waller spricht", "why": "Erste Einordnung nach Fed und CPI vom wahrscheinlichsten Dissenter." }
+  ],
+  "radar": [
+    { "sym": "ENA", "why": "Topgewinner des Tages (+11,8 % in 24h, $0,105, −93 % vom ATH). Treiber ist die von Tether am 8.12. angekündigte strategische Investition in Ethena Labs (laut FinScans mit Option auf bis zu 3 % des ENA-Angebots). Betrag und Abschluss sind nicht bestätigt, die Rally läuft also auf Schlagzeilen.", "risk": "sehr hoch" },
+    { "sym": "HYPE", "why": "+5,6 % in 24h auf $62,78, nur 36 % unter dem ATH und damit relativ einer der stärksten Large Caps. Laut Crypto Briefing erzielte Hyperliquid im Crash einen Rekord-Wochenumsatz von $32,8 Mio. Die Börse profitiert direkt von Volatilität, und der Fed-Abend liefert sie.", "risk": "hoch" },
+    { "sym": "STRK", "why": "Der Quantum-Trade schlechthin: laut AMBCrypto ein Post-Quanten-L1-Plan mit Testnet in rund 45 Tagen und Mainnet in Q1 2027 sowie der Abschied vom Ethereum-L2-Status (Community-Votum 93,5 %, noch nicht beschlossen). Der Kurs ist extrem volatil: 7T +58 %, 24h −20 % auf $0,042, −99 % vom ATH.", "risk": "sehr hoch" }
+  ],
+  "risks": [
+    "Hawkishe Dots (≥ 3 Erhöhungen 2027) oder ein Warsh, der von zu lockeren Bedingungen spricht, plus ein heißer CPI morgen: Die Erholung kippt zurück Richtung BTC $46k bzw. $40,8k, ETH $1.400 und SOL $58.",
+    "Die ETF-Zuflüsse bleiben eine Zwei-Tages-Episode, während die Stablecoin-Basis weiter schrumpft: Dann war der Anstieg nur eine Short-Eindeckung ohne Anschlusskäufe unter dem SMA20 von $55,5k.",
+    "Ein schwacher US-Handelsstart (Death-Cross-Debatte, Nvidia, KI-Trade) schwappt auf Krypto über; dazu können neue Quantum-Schlagzeilen oder Falschmeldungen jederzeit Kaskaden auslösen."
+  ],
+  "playbook": "Der Markt hat vor der Fed gedreht: ETF-Zuflüsse, eingedeckte Shorts und ein neutralisierter 4h-RSI. Der Trend bleibt aber abwärts, solange BTC unter $55,5k liegt, und Fear & Greed 5 ist ein Signal für Akkumulation über Wochen, nicht für einen Einstieg in den Fed-Ausschlag. Für einen disziplinierten Spot-Investor heißt das: vorab definierte Tranchen statt Hinterherkaufen um 20:00 Uhr, Bestätigung erst bei einem Tagesschluss über dem SMA20, und die Fed-Kerze und den CPI morgen abwarten.",
+  "sources": [
+    "https://cryptobriefing.com/bitcoin-climbs-back-above-49000",
+    "https://www.tftc.io/bitcoin-etf-flows/december-2026",
+    "https://investinglive.com/central-banks/fomc-preview-forget-the-rate-hike-this-is-what-the-market-will-focus-on/",
+    "https://u.today/bitcoin-btc-rebounds-to-49000-tracing-a-potential-adam-and-eve-recovery",
+    "https://www.21shares.com/en-eu/insights/bitcoin-outlook-december-2026",
+    "https://www.kucoin.com/news/flash/ethereum-spot-etfs-record-10-4m-net-outflow-on-december-8-marking-17th-consecutive-day-of-outflows",
+    "https://crypto.news/solana-price-rebound-december-7/",
+    "https://ambcrypto.com/inside-starknets-rise-today-a-2027-post-quantum-plan-and-an-exit-from-ethereum-l2/",
+    "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e",
+    "https://www.bloomberg.com/news/videos/2026-12-09/trump-demands-fed-governors-cut-rates-in-reported-email-video",
+    "https://finscans.com/news/2026/12/08/ethena-ena-rallies-7-as-tether-announces-strategic",
+    "https://cryptobriefing.com/hyperliquids-weekly-revenue-hits-record-33m-up-84-amid-bitcoin-volatility"
+  ]
+}
