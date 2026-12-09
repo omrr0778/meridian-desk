@@ -1,0 +1,53 @@
+{
+  "ts": 1796849720924,
+  "kind": "close",
+  "title": "Fed erhöht auf 4,00–4,25 % und signalisiert mehr: BTC fällt von $51k auf $49,7k zurück",
+  "summary": "Die Fed hat einstimmig (12:0) um 25 Bp auf 4,00–4,25 % erhöht; 8 von 18 Dots zeigen drei weitere Erhöhungen 2027. BTC verlor danach rund 3 % vom Tageshoch $51.081 und steht bei $49.719 (24h +4,7 %, 4h −1,9 %), ETH bei $1.486, SOL bei $61,07. Der Desk-Score fiel von 29 am Morgen auf 21 (Risk-Off), Fear & Greed steht bei 5: Die Erholung von $40.811 ist intakt, ein Trendwechsel ist sie noch nicht.",
+  "drivers": [
+    { "t": "Fed-Dots: Zinserhöhungen bis weit in 2027", "why": "Der Schritt selbst war zu ~95 % eingepreist. Neu ist die Breite der Dots: Fast alle Teilnehmer sehen 2–3 weitere Erhöhungen. Der Dollar-Index stieg um 0,4 % auf 105,12, Nasdaq und S&P fielen rund 0,5–0,9 %. Das verteuert Liquidität und belastet Risikoassets." },
+    { "t": "Flachste 2/10-Kurve seit zwei Jahren", "why": "Die 2-jährige Rendite steht bei 4,79 % (−3 Bp), die 10-jährige bei 4,95 % (−6 Bp). Der Anleihemarkt preist eine Wachstumsdelle 2027 ein. Kurzfristig heißt das Druck über den Dollar, mittelfristig steigt die Chance, dass schwache Daten die Hike-Erwartungen wieder senken." },
+    { "t": "ETF-Zuflüsse zurück, aber erst ein Tag", "why": "Am 8.12. flossen netto $418 Mio. in US-Spot-BTC-ETFs (FBTC $298 Mio., IBIT $136 Mio.), der stärkste Tag seit Oktober. Davor lagen sechs Wochen mit Abflüssen von zusammen rund $7,8 Mrd. Erst eine Serie würde den Abwärtstrend der Nachfrage brechen." },
+    { "t": "Quantum-Panik klingt ab", "why": "Keiner der drei Auslöser der Vorwoche (NSA-Hinweis, unbelegter OpenAI-Post von Shkreli, Bewegung angeblicher Satoshi-Coins, die Arkham später einem frühen Miner zuschrieb) hat gezeigt, dass Bitcoins Kryptographie gebrochen ist. Bitcoin-Entwickler peilen Vorschläge für Post-Quantum-Signaturen für Januar 2027 an, Solana Ende März 2027 und Hyperliquid Q1 2027. K33 sieht das Zyklustief in der Vorwoche." }
+  ],
+  "coins": [
+    { "sym": "BTC", "bias": "neutral", "view": "$49.719, RSI 33 (Tag), 4h-RSI 63. Der Kurs liegt 22 % über dem 90-Tage-Tief, aber 10 % unter dem SMA20 ($55.547) und klar unter SMA50/200 ($67.000/$70.250). Funding +11 % p.a. bei Open Interest $2,2 Mrd.: Longs bauen sich schneller auf als die Spot-Nachfrage. Laut CFTC liegen spekulative Longs bei 12 % des OI, nahe Rekord.", "zones": "Support $48.000 / $46.800 (24h-Tief) / $40.811 · Widerstand $51.080 / $55.100–55.500 / $57.500", "plan": "Spot-Szenario: Hält BTC $48k über den CPI, ist eine Erholung bis zur Zone $55,1–55,5k (SMA20) plausibel. Bestätigung erst mit einem Tagesschluss darüber, ein Bodensignal mit starkem Volumen über $59k. Fällt BTC unter $46,8k, droht ein erneuter Test von $41k; Invalidierung des Erholungsszenarios ist ein Tagesschluss unter $46,8k." },
+    { "sym": "ETH", "bias": "neutral", "view": "$1.486 (24h +3,7 %), RSI 35, 7 % unter dem SMA20 ($1.593). Spot-ETH-ETFs haben 15 Handelstage in Folge Abflüsse verbucht (bis 7.12.). Das Funding ist mit +1,6 % p.a. neutral, der Hebel also nicht überdehnt. ETH folgt BTC ohne eigene Stärke.", "zones": "Support $1.400 / $1.242 · Widerstand $1.535 / $1.593–1.604 / $1.717", "plan": "Spot-Szenario: Ein Tagesschluss über $1.535 öffnet $1.600, über $1.717 kippt das Bild ins Positive. Bricht ETH unter $1.400, wird ein Retest von $1.242 wahrscheinlich; ein Schluss darunter wäre das tiefste Niveau seit Januar 2023 und invalidiert die Erholung." },
+    { "sym": "SOL", "bias": "neutral", "view": "$61,07 (24h +2,0 %), RSI 34, unter dem SMA20 ($67,25). Negatives Funding (−4,5 % p.a.) zeigt Shorts im Markt, das ist Brennstoff für Eindeckungen. Fundamental gibt es Rückenwind: Die dritte Rent-Senkung ist auf dem Mainnet live, und es gibt einen Post-Quantum-Fahrplan (Asset-Schutz bis 31.3.2027). SOL-ETFs verloren am 8.12. aber $12 Mio.", "zones": "Support $58,85 / $52,10 · Widerstand $63,25 / $64,80–65,70 / $67,40", "plan": "Spot-Szenario: Ein Ausbruch über $65,70 mit Volumen könnte einen Short-Squeeze Richtung $67–70 auslösen. Fällt SOL unter $58,85, wird $52 wieder relevant; Invalidierung der Erholung ist ein Tagesschluss unter $52,10." }
+  ],
+  "macro": "Nasdaq 100 26.518 (−0,65 %), S&P 500 7.195 (−0,85 %) nach Warshs Pressekonferenz. Der Dollar-Index stieg laut Reuters um 0,4 % auf 105,12, die 2-jährige Rendite steht bei 4,79 %, die 10-jährige bei 4,95 %, Öl bei $81,8. Die Fed erhöhte trotz öffentlicher Forderungen Trumps nach Zinssenkungen. Mehrere Ökonomen (Zandi, Rosenberg, Brooks) nennen den Schritt einen Fehler in einen schwächelnden Arbeitsmarkt hinein. Für Krypto zählt jetzt der CPI morgen: Fällt er weich aus, können die Märkte Erhöhungen für 2027 auspreisen.",
+  "liquidity": "Die Stablecoin-Menge liegt bei $280,2 Mrd.: −0,1 % in 7 Tagen, −3,4 % in 30 Tagen, −6,5 % in 90 Tagen. Frisches Kapital fließt also weiter ab, der Liquiditätsfaktor im Desk-Score steht auf Minimum. Bei den BTC-ETFs war der 8.12. mit +$418 Mio. der beste Tag seit Oktober, nach $7,8 Mrd. Abflüssen in sechs Wochen. ETH-ETFs bluten weiter, SOL-ETFs leicht negativ. Strategy kaufte 500 BTC zu im Schnitt $48.270; GameStop hat dagegen alle rund 3.858 BTC verkauft.",
+  "calendar": [
+    { "when": "Do 14:30", "event": "US-Verbraucherpreise November (CPI y/y Prognose 3,7 %, Kern-CPI m/m 0,2 % nach 0,3 %)", "why": "Der unmittelbare Katalysator nach der Fed. Ein weicher Wert stützt die Erholung bis $52–55k, ein heißer Kern-CPI bestätigt den Pfad der Dots und setzt $48k unter Druck." },
+    { "when": "Fr 09:00", "event": "Wöchentlicher Optionsverfall (Deribit)", "why": "Laut Bitfinex implizieren Optionen bis Freitag eine Spanne von $44.000–50.500. Um den Verfall herum können Pin-Effekte den Kurs bremsen." },
+    { "when": "Fr 20:00", "event": "Rede von Fed-Gouverneur Waller", "why": "Erste Einordnung der Dots durch einen stimmberechtigten Notenbanker. Erhöhungen 2027 eher offen zu lassen, wäre positiv für Risikoassets." }
+  ],
+  "radar": [
+    { "sym": "ZEC", "why": "Das quantenresistente Upgrade „Bonsai“ (SPHINCS-basiert) soll laut Entwickler-Team Zakura „innerhalb von Wochen“ kommen, ein festes Aktivierungsdatum fehlt noch. ZEC steht bei rund $765, 24 % unter dem Hoch der Vorwoche bei $984. Katalysator ist ein bestätigtes Mainnet-Datum im Dezember.", "risk": "sehr hoch" },
+    { "sym": "HYPE", "why": "Hyperliquid hat die Umstellung auf Post-Quantum-Kryptographie zur Priorität erklärt (technischer Vorschlag Q1 2027). HYPE zeigte in der Panik relative Stärke, um $62–65. Der Unlock von ~9,9 Mio. HYPE am 6.12. ist durch; ob die Empfänger verkaufen, ist offen.", "risk": "hoch" },
+    { "sym": "XRP", "why": "Die XRP Ledger Foundation hat binnen fünf Tagen drei quantenresistente Signaturverfahren auf dem AlphaNet getestet (Dilithium, UOV, Falcon). XRP-Fonds halten mit $872 Mio. inzwischen mehr als SOL-Fonds ($842 Mio.). Das Quantum-Narrativ könnte die Rotation tragen.", "risk": "mittel" }
+  ],
+  "risks": [
+    "Ein heißer Kern-CPI am Donnerstag würde die 2027-Dots bestätigen, den Dollar über 105 stützen und BTC unter $48k drücken (Ziel laut 21Shares dann $38,8k).",
+    "Treasury-Firmen unter Druck: Laut The Block könnte Metaplanet rund 7.000 BTC an eine Coinbase-Adresse bewegt haben (unbestätigt). Weitere Zwangsverkäufe von Firmen mit Bitcoin-Bilanzen nach GameStop würden Angebot auf den Markt bringen.",
+    "Das Long-Crowding (Funding +11 % p.a., spekulative CFTC-Longs nahe Rekord) passt nicht zu den weiter sinkenden Stablecoins. Ein Flush der Longs ist möglich, bevor ein nachhaltiger Boden steht."
+  ],
+  "playbook": "Die Fed hat die Erholung gedeckelt, aber nicht gebrochen: Solange BTC über $48k hält, ist die Vorwoche ein Kandidat für das Zyklustief, bestätigt ist sie erst über dem SMA20 bei $55,5k. Ein disziplinierter Spot-Investor wartet den CPI ab, staffelt Käufe nur in vorab definierten Zonen ($48k, $46,8k, $41k) statt im Ausschlag und behandelt Fear & Greed 5 als Signal für Akkumulation über Wochen, nicht über Stunden.",
+  "sources": [
+    "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+    "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+    "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
+    "https://www.analyticsinsight.net/news/crypto-news-today-bitcoin-inflow-gamestop-exits-btc-treasury-zcash-holds-above-usd-750",
+    "https://stockanalysis.com/news/bitcoin-etf-outflows-first-week-december-2026",
+    "https://www.theblock.co/newsletters/data-and-insights/2026-12-09-cryptos-quantum-selloff-452615",
+    "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-reb",
+    "https://www.ig.com/uk/news/ether-price-forecast-ethereum-struggles-as-etf-outflows-and-quantum-fears-weigh-261208",
+    "https://www.thecoinrepublic.com/2026/12/09/solana-sets-2027-mainnet-targets-for-post-quantum-security/",
+    "https://cryptobriefing.com/solanas-third-rent-cut-live-on-mainnet-halves-token-account-deposit/",
+    "https://www.coinreporter.io/2026/12/zcash-jumps-24-percent-bonsai-quantum-resistant-upgrade/",
+    "https://airdropalert.com/blogs/hyperliquid-post-quantum/",
+    "https://tldrdailynews.com/news/business/technology/bitcoin-developers-target-january-2027-for-post-quantum-signature-proposals-amid-market-sell-off-mzpe0ajnlb",
+    "https://www.cryptotimes.io/2026/12/07/kill-the-fud-michael-saylors-strategy-buys-500-btc-at-average-price-of-48270/"
+  ]
+}
