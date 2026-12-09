@@ -1,0 +1,108 @@
+{
+  "ts": 1796795382694,
+  "kind": "morning",
+  "title": "Fed-Tag bei Fear & Greed 5: Erhöhung eingepreist, Ausblick 2027 entscheidet",
+  "summary": "BTC hält $47.600 (24h +0,2 %, 7T −19 %) nach dem Dreijahrestief bei $40.811, das Volumen ist mit dem 0,23-Fachen des Schnitts aber ausgetrocknet. Die Fed erhöht heute um 20:00 Uhr voraussichtlich auf 4,00–4,25 %. Weil das eingepreist ist, bewegt der Dot Plot für 2027 den Markt, nicht der Schritt selbst. Desk-Score 27 (Risk-Off), Fear & Greed 5, und die Shorts bei ETH und SOL sind voll: Das Setup ist zweiseitig explosiv.",
+  "drivers": [
+    {
+      "t": "FOMC heute 20:00 Uhr, Warsh-PK 20:30 Uhr",
+      "why": "25 bp sind fast sicher. Laut Morningstar preisen die Märkte 2027 mindestens zwei weitere Erhöhungen ein. Zeigen die Dots weniger, droht eine Erleichterungsrally aus der Extremangst heraus; signalisiert Warsh dagegen, dass die Bedingungen noch nicht straff sind, drohen höhere Realzinsen und ein Test von $40–41k."
+    },
+    {
+      "t": "Trump-Druck auf die Fed",
+      "why": "Laut CNBC und NYT hat Trump-Beraterin Natalie Harp Fed-Gouverneuren per E-Mail Zinssenkungen abverlangt. Das ist politisches Rauschen und ändert den Entscheid heute kaum, erhöht aber das Risiko von Dissents und einer stärker politisierten Zinskurve."
+    },
+    {
+      "t": "ETF-Exodus hält an",
+      "why": "In der Woche bis 4.12. flossen rund $1,8 Mrd. aus US-Spot-BTC-ETFs ab, die sechste Abflusswoche in Folge (zusammen ca. $7,8 Mrd.). Davon entfielen $1,54 Mrd. auf IBIT, dessen größter Wochenabfluss überhaupt. Der November war mit −$6,2 Mrd. der schlechteste Monat seit Start. Solange der Strukturkäufer fehlt, trägt kein Anstieg."
+    },
+    {
+      "t": "Treasury-Verkäufe",
+      "why": "GameStop hat laut The Block seinen gesamten Bestand von 3.858 BTC verkauft. Laut On-Chain-Berichten haben große Halter in diesem Abwärtsschub zusammen rund 220.000 BTC abgegeben. Das ist Kapitulationsangebot und bestimmt, wie viel Druck übrig bleibt."
+    }
+  ],
+  "coins": [
+    {
+      "sym": "BTC",
+      "bias": "neutral",
+      "view": "$47.608, RSI 26,6 (Tageschart überverkauft, 4h neutral bei 47), −62 % vom ATH, 37 % unter der 200-Tage-Linie ($70.241). Funding +6,9 % p.a. bei leichtem Perp-Abschlag; die Positionierung ist nicht überhitzt. Bias neutral statt bearish, weil Angst und Lage extrem sind; der Trend bleibt klar abwärts.",
+      "zones": "Support $46.160 (24h-Tief) / $40.811 (90-Tage-Tief) · Widerstand $48.737 / $55.111 / $57.493 (≈ SMA20 $55.445)",
+      "plan": "Spot-Szenario: Schließt BTC nach der Fed auf Tagesbasis über $48.737, öffnet sich Raum Richtung $55k (SMA20), dann sind Staffelkäufe mit kleinen Tranchen denkbar. Fällt $46.160, ist ein erneuter Test von $40.8k wahrscheinlich; dort wären gestaffelte Käufe statt eines einzelnen Einstiegs vertretbar. Invalidierung für Longs auf Sicht von Wochen: Tagesschluss unter $40.800. ATR $3.729: Die Fed-Spanne kann ±$4k betragen."
+    },
+    {
+      "sym": "ETH",
+      "bias": "bearish",
+      "view": "$1.420, 24h −2,0 %, 7T −13,7 %, RSI 27,9, −71 % vom ATH. Funding −15,9 % p.a., die Shorts sind stark gedrängt. Laut Stockanalysis zehnte Abflusswoche in Folge bei den ETH-ETFs (−$365 Mio.). Relativ schwächer als BTC.",
+      "zones": "Support $1.401 (24h-Tief) / $1.242 (90-Tage-Tief) · Widerstand $1.527 / $1.604 / $1.717",
+      "plan": "Spot-Szenario: Ein dovisher Dot Plot könnte bei diesem negativen Funding einen Short-Squeeze bis $1.527–1.604 auslösen, das ist eher Entlastung als Trendwende. Erst Tagesschlüsse über $1.604 (≈ SMA20 $1.590) verbessern das Bild. Fällt $1.401, ist $1.242 das Ziel. Invalidierung bullischer Szenarien: Wochenschluss unter $1.242."
+    },
+    {
+      "sym": "SOL",
+      "bias": "bearish",
+      "view": "$59,52, 24h −0,6 %, 7T −15,5 %, RSI 30,4, −80 % vom ATH, nur noch Rang 7. Funding −5,8 % p.a. Die SOL-ETFs zeigen kaum Nachfrage (Tage mit null Netto-Flows Anfang Dezember).",
+      "zones": "Support $58,54 (24h-Tief) / $52,10 (90-Tage-Tief) · Widerstand $64,82 / $65,73 / $67,37 (≈ SMA20 $67,16)",
+      "plan": "Spot-Szenario: Die Zone $52–58 ist der Bereich für gestaffelte Käufe, falls BTC $40.8k hält. Ein Ausbruch über $64,82–65,73 wäre das erste Stärkezeichen. Fällt $52,10 auf Tagesbasis, fehlt ein klarer technischer Boden (Invalidierung)."
+    }
+  ],
+  "macro": "Nasdaq 100 gestern +0,9 % auf 26.691 (Tech-Erholung), S&P 500 +0,5 % auf 7.257. Die US10Y fällt leicht auf 4,995 %, laut Bloomberg gewinnen Anleihen vor der Fed. DXY flach bei 104,78. VIX −6,2 % auf 21,8. Gold $3.797, Öl $82,3. Das Inflationsbild ist hartnäckig (3,7 % im September), der Arbeitsmarkt kühlt ab (November-Payrolls −6.000). Morgen 14:30 Uhr folgt der CPI als zweiter Schock-Termin. Aktien entkoppeln sich von Krypto: Risk-On bei Tech, Risk-Off bei Coins.",
+  "liquidity": "Stablecoin-Angebot $280,1 Mrd., 7T −0,2 %, 30T −3,4 %, 90T −6,6 %: Kapital verlässt das System, statt an der Seitenlinie zu warten. Bei den BTC-ETFs sechs Abflusswochen (≈ $7,8 Mrd.), bei den ETH-ETFs zehn. Eine steigende Zinsbahn und ein DXY über 104 halten die Dollar-Liquidität knapp. BTC-Open-Interest (Desk-Quelle) $2,16 Mrd. bei moderatem Funding: Der Hebel ist weitgehend ausgewaschen.",
+  "calendar": [
+    {
+      "when": "Mi 20:00",
+      "event": "Fed-Zinsentscheid (Prognose 4,25 % Obergrenze), Statement und Projektionen",
+      "why": "Die Dots für 2027 entscheiden: Mehr als zwei Erhöhungen wirken hawkish und belasten BTC; weniger könnten einen Squeeze aus der Extremangst auslösen."
+    },
+    {
+      "when": "Mi 20:30",
+      "event": "Pressekonferenz Kevin Warsh",
+      "why": "Warsh gibt wenig Forward Guidance. Jede Aussage, ob die Bedingungen schon straff sind, verschiebt die Zinserwartungen sofort."
+    },
+    {
+      "when": "Do 14:30",
+      "event": "US-CPI November (Kern m/m Prognose 0,2 %, y/y 2,9 %; Gesamt y/y 3,7 %)",
+      "why": "Unmittelbar nach der Fed: Ein heißer Kern-CPI würde eine dovishe Lesart sofort kippen."
+    },
+    {
+      "when": "Fr 20:00",
+      "event": "Fed-Gouverneur Waller spricht",
+      "why": "Erste Einordnung nach Fed und CPI. Waller gilt als Taktgeber für 2027."
+    }
+  ],
+  "radar": [
+    {
+      "sym": "ENA",
+      "why": "+19 % in 24h. Laut FinScans hat Tether am 8.12. eine strategische Investition in Ethena Labs angekündigt, mit Option auf bis zu 3 % des ENA-Angebots, und XAUt soll Sicherheit für USDe-Gold-Basistrades werden. Betrag und Abschluss sind noch offen, also eine Katalysator-Rally auf unbestätigten Details. −93 % vom ATH.",
+      "risk": "sehr hoch"
+    },
+    {
+      "sym": "HYPE",
+      "why": "Laut Crypto Briefing (DefiLlama-Daten) erzielte Hyperliquid im Crash einen Wochenumsatz-Rekord von $32,8 Mio. (+84 %). Der Kurs von $59 liegt 40 % unter dem ATH: Die Fundamentaldaten laufen dem Preis voraus, die Börse profitiert von Volatilität.",
+      "risk": "hoch"
+    },
+    {
+      "sym": "XMR",
+      "why": "Privacy-Rotation: +4,7 % in 24h, zuvor laut BigGo +9,9 % am 8.12. auf $331,50, jetzt bei $346. Das Gegenrisiko: Das KuCoin-Delisting (seit 30.11.) zersplittert die Liquidität, weitere Delistings sind möglich.",
+      "risk": "hoch"
+    }
+  ],
+  "risks": [
+    "Hawkisher Dot Plot (≥ 3 Erhöhungen 2027) plus heißer CPI am Donnerstag: Doppelschlag mit Ziel BTC $40,8k / ETH $1.242 / SOL $52.",
+    "Weitere ETF-Abflüsse und Treasury-Verkäufe (nach GameStop) verlängern die Angebotswelle; die Stablecoin-Basis schrumpft weiter.",
+    "Dünnes Volumen (BTC 0,23× Durchschnitt) verstärkt Ausschläge in beide Richtungen; ein Short-Squeeze kann Fehlsignale liefern."
+  ],
+  "playbook": "Fear & Greed 5 und eine kapitulierende Angebotsseite sind historisch gute Zonen für Akkumulation über Wochen, aber kein Timing-Signal vor einem Fed- und CPI-Doppel mit Abwärtstrend. Für einen disziplinierten Spot-Investor zählt: Tranchen vorab festlegen (Zonen $46k / $41k bei BTC, $52–58 bei SOL), nicht in den ersten 30 Minuten nach 20:00 Uhr handeln, und eine Trendwende erst über den SMA20-Linien gelten lassen.",
+  "sources": [
+    "https://www.morningstar.com/economy/what-expect-feds-last-meeting-2026",
+    "https://en.coinotag.com/fed-december-9-rate-decision-bitcoin-41000-slide",
+    "https://stockanalysis.com/news/bitcoin-etf-outflows-first-week-december-2026",
+    "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-november-447656",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BRUstVHctSk5KTGNkMEpFSGZ4c05kSm5KQUNXSU5Fc3B3X3RyNWRkbDZ0N1g0bWZ2NVdmY19DYjNHa0xROWs2eVlZUVA3Z3hadm1PMTRzRHhXQnJPSkN2NHpBRmtRQl90Q2NDSlNVY1FFMjJOZkd1MXpVYUZoM03SAYQBQVVfeXFMTVhDMy1Uck9JQmpjdmhWUXVINGo5d3ZrbFdPQWE3UHAyaXlTcEc2bTRKanlHNWgzemQwQWZtblFGWXhtSmF0emNqcHpzd042d1dlUE5GOVdSS1pzdDRRdUMwRm1Pall5QlNEQ0JQUjdIbnNkMGF6MjQ0cTNRdWxsNVpxX0VG?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMk0wQ1A3MXplX0lNQklyM2tyeXo0dWgtOFZPS2xyX1dNWEpBY0pjb3I1aHhxSFZWaUVvLUYtbllsd0w1LVEwaHNlSy1fUkZBOW8wRXd4c1RXNlNTM0NROS1VMzdtSWF5Qlh0OF9xejRKSXBMOEdTQ0lrMUpNclNxcXN1emd0TTBvLWlESFFmWG1FdkRHUVFpUTlxTFhqUER4Vk5jbTBXUnRBYzBUZmt3?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUi1TN2FhdXRxc2hDU0hiMEV0ZFA1MjlnZWZiWTJkUkFfbS1wTG1pc3N1WVRDNXp0Q0FNR0xnLXJJLUFubXZSZC1mV0s5N0tqd0U5WTMxUFpBSEFBYWxtSU14YWxfYWdRMlVBMHZiRW5XTzZZbndRSW5DazZ2cEt3X0toRk5Mc3hINElCUThRLTg?oc=5",
+    "https://finscans.com/news/2026/12/08/ethena-ena-rallies-7-as-tether-announces-strategic",
+    "https://cryptobriefing.com/hyperliquids-weekly-revenue-hits-record-33m-up-84-amid-bitcoin-volatility",
+    "https://finance.biggo.com/news/e85d073f-5555-4026-94b9-105799949392",
+    "https://wisevoter.com/world/us/2026/12/03/solana-etfs-zero-net-flows-dec-2",
+    "https://cryptobriefing.com/bitcoin-whales-sharks-shed-220k-btc/"
+  ]
+}
