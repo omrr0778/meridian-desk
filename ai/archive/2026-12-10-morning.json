@@ -1,0 +1,104 @@
+{
+  "ts": 1796882355854,
+  "kind": "morning",
+  "title": "BTC hält $48,7k nach der Fed-Erhöhung – heute um 14:30 entscheidet der US-CPI",
+  "summary": "Nach der Zinserhöhung auf 4,00–4,25 % ist BTC vom 24h-Hoch $51.081 auf $48.744 zurückgefallen (24h +2,6 %, 7 Tage −7,6 %), ETH steht bei $1.479, SOL bei $60,74. Der Desk-Score hat sich über Nacht von 21 auf 28 verbessert, bleibt aber Risk-Off; Fear & Greed steht seit Tagen bei 5. Der Tag hängt am November-CPI um 14:30: Er entscheidet, ob die Märkte die zusätzlichen Erhöhungen für 2027 aus den Dots glauben.",
+  "drivers": [
+    {
+      "t": "US-CPI November heute 14:30",
+      "why": "Erwartet: Gesamtrate −0,1 % m/m (Vormonat +0,4 %) und 3,7 % y/y, Kernrate +0,2 % m/m und 2,9 % y/y. Nach den hawkishen Dots ist das der erste harte Test. Eine Kernrate über 0,3 % m/m stützt weitere Erhöhungen, Dollar und 10-jährige Rendite (aktuell 4,95 %) und trifft BTC direkt. Ein weicher Wert gibt der Erholung seit $40.811 Luft."
+    },
+    {
+      "t": "Fed gegen Weißes Haus",
+      "why": "Trump kritisiert die Erhöhung öffentlich und hat laut US-Medien direkt an den Fed-Vorstand geschrieben. Warsh signalisiert laut Bloomberg, dass die Fed fallende Aktienkurse nicht mit einer schnellen Wende auffangen wird. Kurzfristig fehlt damit der „Fed-Put“. Der politische Druck ist ein Risiko für die Unabhängigkeit der Notenbank und schürt Volatilität bei den Renditen."
+    },
+    {
+      "t": "ETF-Nachfrage kehrt zurück",
+      "why": "Nach $418 Mio. am 8.12. flossen am 9.12. netto $177 Mio. in US-Spot-BTC-ETFs (FBTC $130 Mio., IBIT ca. $61 Mio., BITB −$6 Mio.), laut SoSoValue der dritte Zuflusstag in Folge. In der Woche bis 4.12. waren noch $1,8 Mrd. abgeflossen. Eine Serie bis Wochenende wäre das erste echte Nachfragesignal seit Oktober."
+    },
+    {
+      "t": "Regulatorischer Rückenwind",
+      "why": "Das US-Arbeitsministerium hat die 401(k)-Safe-Harbor-Regel finalisiert, die das Klagerisiko für Arbeitgeber bei Krypto-Beimischungen senkt. Die SEC priorisiert einen Rahmen für Self-Custody-Wallets und schlägt Broker-Dealer-Regeln für digitale Assets vor. Das ist strukturell positiv, wirkt aber über Monate und nicht über Tage."
+    }
+  ],
+  "coins": [
+    {
+      "sym": "BTC",
+      "bias": "neutral",
+      "view": "$48.744, RSI 32 (Tag), 4h-RSI 52. Der Kurs liegt 19 % über dem 90-Tage-Tief, aber 11 % unter dem SMA20 ($55.082) und weit unter SMA50/200 ($66.390/$70.136). Funding +7 % p.a. bei Open Interest $2,2 Mrd., Perp-Prämie leicht negativ: Der Hebel ist seit gestern Abend etwas abgebaut. Volumen nur 0,3× Durchschnitt, die Erholung hat noch wenig Überzeugung.",
+      "zones": "Support $47.415 (24h-Tief) / $46.300 / $40.811 · Widerstand $50.437 (Tageseröffnung) / $51.081 / $55.100 (SMA20)",
+      "plan": "Spot-Szenario: Hält BTC nach dem CPI $47.400 und schließt der Tag über $50.400, ist ein Test von $55.100 möglich; gestaffelte Käufe sind dann vertretbarer als ein großer Einstieg. Fällt ein heißer CPI mit einem Bruch von $46.300 zusammen, droht der Rücklauf Richtung $40.811. Invalidierung des Erholungsszenarios: Tagesschluss unter $46.300."
+    },
+    {
+      "sym": "ETH",
+      "bias": "neutral",
+      "view": "$1.478,69, 24h +4,2 % und damit stärker als BTC. RSI 35, 4h-RSI 52, SMA20 $1.587. Funding −8,5 % p.a. bei Open Interest $1,1 Mrd.: Shorts zahlen, die Positionierung ist bärisch. Das ist Treibstoff für einen Short-Squeeze, falls der CPI weich ausfällt. Ethereums Post-Quantum-Upgrade Hegotá ist für Q1 2027 angepeilt.",
+      "zones": "Support $1.412 (24h-Tief) / $1.242 (90T-Tief) · Widerstand $1.535–1.540 / $1.604 / $1.717",
+      "plan": "Spot-Szenario: Ein Tagesschluss über $1.540 bei weiter negativem Funding öffnet $1.604–1.717. Ein Rutsch unter $1.412 macht das 90-Tage-Tief bei $1.242 wieder zum Thema. Invalidierung: Tagesschluss unter $1.400."
+    },
+    {
+      "sym": "SOL",
+      "bias": "bearish",
+      "view": "$60,74, 24h +2,0 %, 7 Tage −11,5 % und damit schwächer als BTC und ETH. RSI 35, SMA20 $66,90, SMA50 $79,73. Funding +5,5 % p.a. bei Open Interest $258 Mio. Relativ hohes Volumen (0,8×) bei kaum Kursgewinn deutet auf Angebot über $62. Anza meldet, dass Solana seine Post-Quantum-Ziele früher als geplant erreichen könnte; neue Programme müssen künftig sBPFv3 nutzen.",
+      "zones": "Support $59,30 (24h-Tief) / $52,10 (90T-Tief) · Widerstand $63,25 / $64,82–65,73 / $67,40",
+      "plan": "Spot-Szenario: Erst ein Tagesschluss über $65 holt SOL aus der relativen Schwäche, dann ist $67–70 erreichbar. Unter $59,30 wird $52,10 wahrscheinlicher; dort wäre eine gestaffelte Zone für Langfrist-Spot. Invalidierung des Erholungsszenarios: Tagesschluss unter $59."
+    }
+  ],
+  "macro": "Nasdaq 100 schloss bei 26.852 (+0,6 %), der S&P 500 flach bei 7.258, nachdem die Fed eine Erhöhung beschlossen und weitere signalisiert hat. Der Dollar-Index (104,63) hat den Anstieg nach der Fed wieder abgegeben. Die 10-jährige Rendite steht bei 4,95 %, der VIX fiel um 5 % auf 20,7. Gold steht bei $3.823, Öl bei $82. Krypto-Aktien liefen gestern stark (MSTR und COIN je +8,9 %, IBIT +5,7 %). Heute zählen CPI und Arbeitslosenanträge (14:30), dazu Jensen Huang vor dem Geheimdienstausschuss des Repräsentantenhauses. Die Reaktion auf die gestrigen Broadcom-Zahlen bestimmt den Ton bei Tech.",
+  "liquidity": "Die Stablecoin-Menge liegt bei $280,8 Mrd.: +0,2 % in 7 Tagen, aber −2,9 % in 30 und −6,2 % in 90 Tagen. Der Abfluss stoppt, ein neuer Zufluss ist noch nicht erkennbar. Die US-Spot-BTC-ETFs hatten drei Zuflusstage in Folge ($418 Mio. am 8.12., $177 Mio. am 9.12.) nach $1,8 Mrd. Abfluss in der Woche bis 4.12. Die BTC-Dominanz liegt bei 54,7 %, die gesamte Marktkapitalisierung bei $1,79 Bio. (24h −0,6 %). Höhere US-Zinsen und ein Dollar über 104 bremsen die Dollar-Liquidität weiter.",
+  "calendar": [
+    {
+      "when": "Do 14:30",
+      "event": "US-CPI November (Gesamt −0,1 % m/m / 3,7 % y/y erwartet; Kern +0,2 % / 2,9 %)",
+      "why": "Wichtigster Termin der Woche. Entscheidet, ob die hawkishen Dots eingepreist bleiben, und bewegt so Dollar, Renditen und BTC."
+    },
+    {
+      "when": "Do 14:30",
+      "event": "US-Erstanträge auf Arbeitslosenhilfe",
+      "why": "Schwache Arbeitsmarktdaten würden die Hike-Erwartungen für 2027 dämpfen."
+    },
+    {
+      "when": "Fr 08:00",
+      "event": "UK-BIP Oktober",
+      "why": "Nebenschauplatz, beeinflusst aber den Dollar über Pfund und Zinsen in Europa."
+    },
+    {
+      "when": "Fr 20:00",
+      "event": "Rede von Fed-Gouverneur Waller",
+      "why": "Erste Einordnung des CPI durch ein Mitglied des Fed-Vorstands. Er kann die Zinserwartungen in beide Richtungen verschieben."
+    }
+  ],
+  "radar": [
+    {
+      "sym": "ZEC",
+      "why": "Zcash ist auf Platz 11 vorgerückt und steigt 24h um rund 5,7 %. Drei Vorschläge zu Post-Quantum-Sicherheit und Privacy-Pools erhielten über 99,8 % Zustimmung. Privacy und Quantum-Sicherheit sind gerade die stärksten Narrative.",
+      "risk": "hoch"
+    },
+    {
+      "sym": "ENA",
+      "why": "Ethena stieg am 9.12. um fast 26 %. Gerücht: Berichte, Tether plane eine strategische Beteiligung; das ist bislang von keiner Seite bestätigt. Ohne Bestätigung ist das Rücksetzrisiko groß.",
+      "risk": "sehr hoch"
+    },
+    {
+      "sym": "VVV",
+      "why": "Venice Token ist 24h der zweitstärkste Wert unter den Top-Coins (+13,7 % auf $25,33, Platz 56) und liegt nur 27 % unter dem Allzeithoch. Er gilt als AI-Narrativ-Wert mit relativer Stärke, während BTC auf Wochensicht fällt.",
+      "risk": "sehr hoch"
+    }
+  ],
+  "risks": [
+    "Heißer CPI (Kernrate ≥0,3 % m/m): Dann steigen Dollar und Renditen, und ein Bruch von $46.300 öffnet den Weg zum Tief bei $40.811.",
+    "Eskalation zwischen Trump und der Fed: Zweifel an der Unabhängigkeit der Notenbank können lange Renditen nach oben treiben und Risikoassets belasten.",
+    "Die Quantum-Debatte bleibt ein Abschlag: CryptoQuant hält einen Bitcoin-Upgradepfad über ganz 2027 oder länger für möglich. Jede neue Schlagzeile kann erneut Panikverkäufe auslösen."
+  ],
+  "playbook": "Extreme Angst (F&G 5), drei ETF-Zuflusstage und ein abgekühltes Funding sprechen für eine Bodenbildung, aber Trend, Liquidität und Fed sind klar gegen den Markt. Vor 14:30 keine großen Einstiege; wer aufbauen will, tut das gestaffelt nach der CPI-Reaktion und mit festen Invalidierungen ($46.300 BTC, $1.400 ETH, $59 SOL).",
+  "sources": [
+    "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+    "https://www.kucoin.com/news/flash/bitcoin-spot-etfs-see-177m-net-inflow-on-december-9-marking-third-consecutive-day-of-inflows",
+    "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-9-2026",
+    "https://crypto.news/bitcoin-price-recovery-fed-cpi-market-events-december/",
+    "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
+    "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
+    "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
+    "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-may-have-hit-cycle-bottom-as-capitulation-signals-reach-historic-extremes-k33-202612090258"
+  ]
+}
